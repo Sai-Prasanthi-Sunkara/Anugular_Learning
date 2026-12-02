@@ -8,17 +8,19 @@
     <!-- <h1>Welcome To Parent Component</h1>
     <h2 class="text-3xl font-bold">Parent Component</h2>
     <p>Quantity: {{ quantity() }}</p> -->
-    <div class="flex flex-col justify-center items-center text-center font-mono">
+    <div class="bg-grey-600 flex flex-col justify-center items-center text-center font-mono">
       <h1>Welcome To Parent Component</h1>
       <h2 class="text-3xl font-bold">Parent Component</h2>
       <p>Quantity_Parent: {{ quantity_parent() }}</p>
       <p>Username: {{ userName_parent }}</p>
-      <button class="bg-green-50 rounded-2xl px-2 py-2 m-3" (click)="resetChildMsg()">
+      <p>Number: {{ childComponent()?.number() }}</p>
+      <button class="bg-green-500 rounded-2xl px-2 py-2 m-3" (click)="resetChildMsg()">
         resetChildMsg
       </button>
-      <button class="bg-green-50 rounded-2xl px-2 py-2 m-3" (click)="showChildMsg()">
+      <button class="bg-white-500 rounded-2xl px-2 py-2 m-3" (click)="showChildMsg()">
         showChildMsg
       </button>
+      <!-- <app-child></app-child> -->
     </div>
   </div>
   <div

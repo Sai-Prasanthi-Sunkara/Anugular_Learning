@@ -1,6 +1,7 @@
-import { Component, model } from '@angular/core';
+import { Component, model, viewChild } from '@angular/core';
 import { Child } from '../child/child';
 import { ViewChild } from '@angular/core';
+import { signal } from '@angular/core';
 @Component({
   selector: 'app-parent',
   imports: [Child],
@@ -18,11 +19,11 @@ onChildDataSaved_parent(data: string) {
 // model for both sharing the data and update the values in both directions Parent -> <- child (also need to create in parent component too)
 quantity_parent = model(0);
 
-childComponent=ViewChild(Child); // reference to the child component instance
+childComponent=viewChild(Child); // reference to the child component instance
 resetChildMsg() {
-  this.childComponent?.reset();
+  this.childComponent()?.reset();
 }
 showChildMsg() {
-  this.childComponent?.showMsg();
+  this.childComponent()?.showMsg();
 }
 }

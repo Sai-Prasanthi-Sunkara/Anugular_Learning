@@ -1,5 +1,29 @@
 <p>home works!</p>
 
+<button (click)="loadPosts()" class="bg-blue-500 text-white rounded px-3 py-1">Load Posts</button>
+<button (click)="getPostById(1)" class="bg-blue-500 text-white rounded px-3 py-1">
+  Get Post by ID
+</button>
+@if (searchPost(); as p) {
+  <p>{{ p.id }}</p>
+  <p>{{ p.userId }}</p>
+  <p>{{ p.title }}</p>
+  <p>{{ p.body }}</p>
+}
+<button (click)="addPost()" class="bg-blue-500 text-white rounded px-3 py-1">Add Post</button>
+@for (item of posts(); track item.id) {
+  <p>{{ item.id }}</p>
+  <p>{{ item.userId }}</p>
+  <p>{{ item.title }}</p>
+  <p>{{ item.body }}</p>
+  <button (click)="updatePost(item.id)" class="bg-blue-500 text-white rounded px-3 py-1">
+    Update Post
+  </button>
+  <button (click)="deletePost(item.id)" class="bg-blue-500 text-white rounded px-3 py-1">
+    Delete Post
+  </button>
+}
+
 <!--  navigating to the components using the routingLink -->
 <!-- <h3 class="text-center">navigating to the components using the routingLink</h3> -->
 
