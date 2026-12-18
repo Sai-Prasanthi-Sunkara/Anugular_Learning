@@ -2,7 +2,7 @@ import { Routes } from '@angular/router';
 import { Home } from './pages_routing/home/home';
 import { About } from './pages_routing/about/about';
 import { Products } from './pages_routing/products/products';
-import { UserInfo } from './user-info/user-info';
+import { UserInfo } from './Training_examples/user-info/user-info';
 import{Child} from './pages_routing/child/child';
 import { Component, signal } from '@angular/core';
 import { Register } from './pages_routing/register/register';
@@ -14,12 +14,14 @@ import { Profile } from './pages_routing/dashboard/profile/profile';
 import { Settings } from './pages_routing/dashboard/settings/settings';
 import { Orders } from './pages_routing/dashboard/orders/orders';
 import { Dashboardhom } from './pages_routing/dashboard/dashboardhom/dashboardhom';
-import { canActivateauthGuard } from './guards/can-activateauth-guard';
-import { canActivateChildGuardGuard } from './guards/can-activate-child-guard-guard';
-import { canDeactivateauthGuard } from './guards/can-deactivateauth-guard';
-import { canMatchauthGuard } from './guards/can-matchauth-guard';
+import { canActivateauthGuard } from './pages_routing/about/guards/can-activateauth-guard';
+import { canActivateChildGuardGuard } from './pages_routing/about/guards/can-activate-child-guard-guard';
+import { canDeactivateauthGuard } from './pages_routing/about/guards/can-deactivateauth-guard';
+import { canMatchauthGuard } from './pages_routing/about/guards/can-matchauth-guard';
 import { Signal } from './pages_routing/signal/signal';
 import { Parent } from './pages_routing/parent/parent';
+import { Headr } from './Kisan-Vani/shared/Components/headr/headr';
+import { UserLogin } from './Kisan-Vani/features/user-login/user-login';
 
 export const routes: Routes = [
   // routing paths
@@ -34,6 +36,14 @@ export const routes: Routes = [
     path: '',
     redirectTo: 'pages_routing/parent',
     pathMatch: 'full',
+  },
+  {
+path: 'Kisan-Vani/features/user-login',
+    component:UserLogin,
+  },
+  {
+    path: 'Kisan-Vani/shared/Components/header',
+    component:Headr,
   },
   {
     path: 'pages_routing/signal',

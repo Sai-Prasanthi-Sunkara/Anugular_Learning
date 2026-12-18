@@ -1,0 +1,40 @@
+<p>headr works!</p>
+
+<header>
+  <!--left section -->
+  <div class="left-section">
+    <div class="logo">
+      <img src="appInfo.logo" alt="Logo" />
+    </div>
+    <button class="menu-toggle">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <div class="app-info">
+      <h1>{{ appInfo.name }}</h1>
+      <p>{{ appInfo.tagline }}</p>
+    </div>
+  </div>
+  <!--right section -->
+
+  <div class="right-section">
+    <div class="language-selector">
+      <label for="language">Language:</label>
+      <select id="language">
+        <span>🌐</span>
+        <span>English</span>
+        <span>⌄</span>
+        <!-- [(ngModel)]="selectedLanguage"> -->
+        <!-- <option *ngFor="let language of languages" [value]="language.code">
+          {{ language.name }}
+        </option> -->
+      </select>
+    </div>
+    <div class="user-profile">
+      <img src="userProfile.avatar" alt="User Avatar" />
+      <span>👤</span>
+      <!-- <span>{{ userProfile.name }}</span> -->
+    </div>
+  </div>
+</header>

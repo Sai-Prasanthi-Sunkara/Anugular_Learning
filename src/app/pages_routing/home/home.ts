@@ -1,8 +1,8 @@
 import { Component, inject, OnInit } from '@angular/core';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { Router } from '@angular/router';
-import { PostService } from '../../service/post-service';
-import { Post } from '../../Model/post';
+import { PostService } from '../service/post-service';
+import { Post } from '../Model/post';
 import { signal } from '@angular/core';
 
 @Component({

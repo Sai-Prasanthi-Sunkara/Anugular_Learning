@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { Shopping} from '../../service/shopping';
+import { Shopping} from '../service/shopping';
 import { inject } from '@angular/core';
 
 @Component({

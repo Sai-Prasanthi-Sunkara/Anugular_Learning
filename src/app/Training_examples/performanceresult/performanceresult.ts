@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { pipe } from 'rxjs';
-import { PerformancePipe } from '../performance-pipe';
+import { PerformancePipe } from '../../performance-pipe';
 
 @Component({
   selector: 'app-performanceresult',

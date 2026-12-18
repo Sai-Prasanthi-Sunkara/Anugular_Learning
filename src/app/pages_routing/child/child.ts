@@ -1,5 +1,5 @@
 import { Component, input, model, output, signal } from '@angular/core';
-import { CartService } from '../../service/cart-service';
+import { CartService } from '../service/cart-service';
 import { inject } from '@angular/core';
 @Component({
   selector: 'app-child',

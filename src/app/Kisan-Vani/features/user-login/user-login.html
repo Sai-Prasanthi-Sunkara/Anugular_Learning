@@ -1,0 +1,28 @@
+<p>user-login works!</p>
+<p>login works!</p>
+<section class="login_section">
+  <div class="left_section">
+    <div class="logo">
+      <img src="appInfo.logo" alt="Logo" />
+    </div>
+    <div class="app_info">
+      <h1>{{ appInfo.name }}</h1>
+      <p>{{ appInfo.tagline }}</p>
+    </div>
+  </div>
+  <div class="right_section">
+    <div class="login_form">
+      <div class="title">Farmer Login</div>
+      <div class="login_tag_line">Access your account to explore crops and market prices</div>
+
+      <form [formGroup]="loginForm">
+        <label for="username">Enter your registered name:</label>
+        <input type="text" formControlName="username" placeholder="enter name" />
+        <label for="password"> Enter your password </label>
+        <input type="password" formControlName="password" placeholder="password" />
+        <button type="submit">Login</button>
+        <label for="demo">Demo login:User Name:farmer | Password:farmer123</label>
+      </form>
+    </div>
+  </div>
+</section>
