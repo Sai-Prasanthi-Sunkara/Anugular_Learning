@@ -4,19 +4,76 @@ section{
   width: 100vw;
   height: 100vh;
   display: flex;
+  flex-direction: column;
   justify-content: center;
+  position: relative;
+}
+.main_section
+{
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+    margin-top: 66px;
+}
+.title_section{
+  display: flex;
+  align-items: center;
+  margin-block: 20px;
+}
+.logo-img{
+  width: 100px;
+  height: 80px;
+  /* margin-right: 10px; */
+}
+.app_info h1{
+  font-size: 24px;
+  margin: 0;
+  color:rgb(1, 67, 1);
+  font-weight:900;
+}
+.app_info p{
+  font-size: 16px;
+  margin: 0;
+  color: rgb(1, 33, 1);
+  font-style: italic;
+}
+.caption{
+  display: flex;
+  flex-direction: column;
+  margin-block: 10px;
+  color:rgb(1, 67, 1);
+  font-size: 20px;
+font-weight: 780;
+}
+.caption_span{
+  font-size: 18px;
+  color: rgb(6, 166, 6);
+}
+.caption_text{
+  font-size: 16px;
+  line-height: 1;
+  color: rgb(1, 33, 1);
+  margin-bottom: 20px;
+}
+.green_bar{
+  width: 5px;
+  height: 100%;
+  background-color: #4CAF50;
+  margin-top: 10px;
+  position: absolute;
 }
 .login_form{
-  width: 400px;
-  height: 400px;
-  background-color: #ffffff;
-  margin: auto;
-  margin-top: 100px;
-  padding: 20px;
-  border-radius: 10px;
-  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
-  padding: 20px;
-  margin-left:280px;
+    width: 450px;
+    height: 450px;
+    background-color: #ffffff;
+    margin: auto;
+  
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    margin-left: 398px;
 }
 input[type="text"], input[type="password"] {
   width: 100%;
@@ -24,4 +81,36 @@ input[type="text"], input[type="password"] {
   margin: 10px 0;
   border: 1px solid #ccc;
   border-radius: 5px;
+}
+.login_form .tag_line{
+
+}
+
+
+.bottom_tag_line{
+  /* position: absolute; */
+  margin-bottom: 10px;
+  width: 100%;
+  text-align: center;
+  margin-inline: auto;
+  left:0;
+  right:0;
+  color: rgb(6, 137, 6);
+  padding: 10px;
+  font-size: 14px;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+.bottom_tag_line span{
+ position:relative;
+ margin-left:20px;
+}
+.bottom_tag_line span::before{
+  content: "";
+  position: absolute;
+  left: -8px;
+  width: 4px;
+  height: 4px;
+  background-color: rgb(6, 137, 6);
+  top:8px;
+  border-radius: 50%;
 }

@@ -1,28 +1,45 @@
 <p>user-login works!</p>
 <p>login works!</p>
 <section class="login_section">
-  <div class="left_section">
-    <div class="logo">
-      <img src="appInfo.logo" alt="Logo" />
+  <div class="main_section">
+    <div class="left_section">
+      <div class="title_section">
+        <div class="logo">
+          <img src="/assets/images/Application_logo_farmer.png" alt="Logo" class="logo-img" />
+        </div>
+        <div class="app_info">
+          <h1>{{ appInfo.name }}</h1>
+          <p>{{ appInfo.tagline }}</p>
+        </div>
+      </div>
+      <div class="caption">
+        <div class="caption_line">Together for a</div>
+        <div class="caption_span">Prosperous Agriculture</div>
+      </div>
+
+      <div class="caption_text">
+        Get real-time crop prices, useful insights<br />
+        and support for a better tomorrow
+        <div class="green_bar"></div>
+      </div>
     </div>
-    <div class="app_info">
-      <h1>{{ appInfo.name }}</h1>
-      <p>{{ appInfo.tagline }}</p>
+    <div class="right_section">
+      <div class="login_form">
+        <div class="title">Farmer Login</div>
+        <div class="login_tag_line">Access your account to explore crops and market prices</div>
+
+        <form [formGroup]="loginForm">
+          <label for="username">Enter your registered name:</label>
+          <input type="text" formControlName="username" placeholder="enter name" />
+          <label for="password"> Enter your password </label>
+          <input type="password" formControlName="password" placeholder="password" />
+          <button type="submit">Login</button>
+          <label for="demo">Demo login:User Name:farmer | Password:farmer123</label>
+        </form>
+      </div>
     </div>
   </div>
-  <div class="right_section">
-    <div class="login_form">
-      <div class="title">Farmer Login</div>
-      <div class="login_tag_line">Access your account to explore crops and market prices</div>
-
-      <form [formGroup]="loginForm">
-        <label for="username">Enter your registered name:</label>
-        <input type="text" formControlName="username" placeholder="enter name" />
-        <label for="password"> Enter your password </label>
-        <input type="password" formControlName="password" placeholder="password" />
-        <button type="submit">Login</button>
-        <label for="demo">Demo login:User Name:farmer | Password:farmer123</label>
-      </form>
-    </div>
+  <div class="bottom_tag_line">
+    <p>© 2023 Kisan Vani <span>Support for Farmers</span> <span>Growth for Agriculture</span></p>
   </div>
 </section>
