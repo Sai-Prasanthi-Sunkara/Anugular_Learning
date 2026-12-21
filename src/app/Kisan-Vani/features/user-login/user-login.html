@@ -25,15 +25,15 @@
     </div>
     <div class="right_section">
       <div class="login_form">
-        <div class="title">Farmer Login</div>
+        <div class="title">User Login</div>
         <div class="login_tag_line">Access your account to explore crops and market prices</div>
 
         <form [formGroup]="loginForm">
           <label for="username">Enter your registered name:</label>
           <input type="text" formControlName="username" placeholder="enter name" />
-          @if (loginForm.get('username')?.invalid) {
+          <!-- @if (loginForm.get('username')?.invalid) {
             <div class="error">Please enter a valid username.</div>
-          }
+          } -->
           @if (loginForm.get('username')?.pending) {
             <div class="error">Checking username availability...</div>
           }
@@ -49,9 +49,9 @@
           }
           <label for="password"> Enter your password </label>
           <input type="password" formControlName="password" placeholder="password" />
-          @if (loginForm.get('password')?.invalid) {
+          <!-- @if (loginForm.get('password')?.invalid) {
             <div class="error">Password must be at least 6 characters long.</div>
-          }
+          } -->
           @if (
             loginForm.get('password')?.dirty &&
             loginForm.get('password')?.touched &&
