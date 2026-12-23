@@ -3,7 +3,7 @@ import { Home } from './pages_routing/home/home';
 import { About } from './pages_routing/about/about';
 import { Products } from './pages_routing/products/products';
 import { UserInfo } from './Training_examples/user-info/user-info';
-import{Child} from './pages_routing/child/child';
+import { Child } from './pages_routing/child/child';
 import { Component, signal } from '@angular/core';
 import { Register } from './pages_routing/register/register';
 import { Login } from './pages_routing/login/login';
@@ -38,12 +38,12 @@ export const routes: Routes = [
     pathMatch: 'full',
   },
   {
-path: 'Kisan-Vani/features/user-login',
-    component:UserLogin,
+    path: 'Kisan-Vani/features/user-login',
+    component: UserLogin,
   },
   {
     path: 'Kisan-Vani/shared/Components/header',
-    component:Headr,
+    component: Headr,
   },
   {
     path: 'pages_routing/signal',
@@ -77,11 +77,11 @@ path: 'Kisan-Vani/features/user-login',
     component: ProductDetails,
   },
   {
-    path:'pages_routing/parent',
+    path: 'pages_routing/parent',
     component: Parent,
   },
   {
-    path:'pages_routing/child',
+    path: 'pages_routing/child',
     component: Child,
   },
   {

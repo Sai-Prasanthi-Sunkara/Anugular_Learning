@@ -10,10 +10,14 @@ import { FormGroup, FormControl, Validators } from '@angular/forms';
   styleUrl: './user-login.css',
 })
 export class UserLogin {
-   appInfo=appInfo;
+  appInfo = appInfo;
 
-   loginForm = new FormGroup({
-    username: new FormControl('', [Validators.required, Validators.minLength(10), Validators.pattern('^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$')]),
+  loginForm = new FormGroup({
+    username: new FormControl('', [
+      Validators.required,
+      Validators.minLength(10),
+      Validators.pattern('^[a-zA-Z0-9 ]+$'),
+    ]),
     password: new FormControl('', [Validators.required, Validators.minLength(6)]),
   });
   submit() {
@@ -22,12 +26,8 @@ export class UserLogin {
       const password = this.loginForm.get('password')?.value;
       console.log('Username:', username);
       console.log('Password:', password);
-    }else {
+    } else {
       console.log('Form is invalid');
     }
   }
 }
-
-
-
-
